@@ -1,6 +1,6 @@
 # Installation machine docker
 
-Installation basique d’une machine virtuelle debian 11
+Installation basique d’une machine virtuelle Debian 11
 
 - Stockage de 30GB
 - 2GB de RAM
@@ -12,7 +12,7 @@ Les outils systèmes ainsi que Openssh sont installés par défaut
 
 # Docker engine
 
-## Prerequis
+## Prérequis
 
 Récupérer les paquets afin d’autoriser apt a utiliser des repos en HTTPS
 
@@ -21,7 +21,7 @@ sudo apt-get update
 sudo apt-get install ca-certificates curl gnupg -y
 ```
 
-Ajout de la clef officiel GPG de Docker
+Ajout de la clef officielle GPG de Docker
 
 ```
 sudo install -m 0755 -d /etc/apt/keyrings
@@ -46,15 +46,15 @@ sudo apt update
 
 ## Installation de docker
 
-Recupérer les paquets
+Récupérer les paquets
 
 ```markdown
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-### Verification de l’installation
+### Vérification de l’installation
 
-Executer la commande suivante pour lancer le container de test
+Exécuter la commande suivante pour lancer le container de test
 
 ```markdown
 sudo docker run hello-world
