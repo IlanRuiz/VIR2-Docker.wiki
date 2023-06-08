@@ -133,3 +133,5 @@ docker network ls
 #Afficher l'IP des différents container avec le nom du sous-réseau
 docker inspect vir2-docker-eleve1 
 ```
+# Modification du projet
+Si des modifications doivent être apportées au projet, tel que l'ajout d'autres applications sur la machine pirate ou laboratoire, il sera nécessaire de modifier les dockerfiles.
